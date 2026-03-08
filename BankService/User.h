@@ -22,7 +22,7 @@ public:
 	User(std::string login,
 		std::string passwordHash,
 		Role role)
-		: id_(UUID::generate()),
+		: id_(MYUUID::generate()),
 		login_(std::move(login)),
 		passwordHash_(std::move(passwordHash)),
 		role_(role)

@@ -14,7 +14,7 @@ public:
 		name_(std::move(name)),
 		employeeIds_(std::move(employeeIds)) {}
 	Enterprise(std::string name)
-		: Enterprise(UUID::generate(), std::move(name), {}) {}
+		: Enterprise(MYUUID::generate(), std::move(name), {}) {}
 
 	void addEmployee(const std::string& id) {
 		employeeIds_.push_back(id);

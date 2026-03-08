@@ -13,7 +13,7 @@ public:
 		  balance_(balance), interestRate_(interestRate),
 		  blocked_(blocked), closed_(closed) {}
 	Deposit(std::string clientId, double interestRate)
-		: Deposit(UUID::generate(), std::move(clientId), 0.0, interestRate, false, false) {}
+		: Deposit(MYUUID::generate(), std::move(clientId), 0.0, interestRate, false, false) {}
 
 	void deposit(double amount) {
 		if (closed_) throw std::runtime_error("Deposit close");

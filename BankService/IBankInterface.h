@@ -5,5 +5,5 @@
 
 class IBankInterface : virtual public IBaseInterface<Bank> {
 public:
-	virtual std::unique_ptr<Bank> findByName(const std::string& name) = 0;
+	virtual std::unique_ptr<Bank> findByName(const std::string& name) const = 0;
 };

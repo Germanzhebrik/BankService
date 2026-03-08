@@ -20,7 +20,7 @@ public:
 	{}
 	SalaryRequest(std::string clientId,
 		std::string enterpriseId)
-		: SalaryRequest(UUID::generate(), std::move(clientId), std::move(enterpriseId), SalaryRequestStatus::PENDING) {}
+		: SalaryRequest(MYUUID::generate(), std::move(clientId), std::move(enterpriseId), SalaryRequestStatus::PENDING) {}
 
 	void approve() noexcept { status_ = SalaryRequestStatus::APPROVED; }
 	void reject() noexcept { status_ = SalaryRequestStatus::REJECTED; }

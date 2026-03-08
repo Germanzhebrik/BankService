@@ -10,5 +10,5 @@ public:
 		: User(std::move(login), std::move(passwordHash), MANAGER) {}
 	Manager(std::string login,
 		std::string passwordHash)
-		: Manager(UUID::generate(), std::move(login), std::move(passwordHash)) {}
+		: Manager(MYUUID::generate(), std::move(login), std::move(passwordHash)) {}
 };

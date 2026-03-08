@@ -2,7 +2,7 @@
 #include "IBaseInterface.h"
 #include "Enterprise.h"
 
-class IEnterpriseInterface : public IBaseInterface<Enterprise> {
+class IEnterpriseInterface : virtual public IBaseInterface<Enterprise> {
 public:
-	virtual std::unique_ptr<Enterprise> findEnterprise(const std::string& name) const  = 0;
+	virtual std::unique_ptr<Enterprise> findEnterprise(const std::string& name) const = 0;
 };

@@ -12,7 +12,7 @@ public:
 	{}
 	Client(std::string login,
 		std::string passwordHash)
-		: Client(UUID::generate(), std::move(login), std::move(passwordHash), false) {}
+		: Client(MYUUID::generate(), std::move(login), std::move(passwordHash), false) {}
 
 	bool isApproved() const { return approved_; }
 	void Approve() { approved_ = true; }

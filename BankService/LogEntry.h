@@ -15,7 +15,7 @@ public:
 	{}
 	LogEntry(std::string userId,
 		std::string action)
-		: LogEntry(UUID::generate(), std::move(userId), std::move(action), std::time_t(nullptr)) {}
+		: LogEntry(MYUUID::generate(), std::move(userId), std::move(action), std::time(nullptr)) {}
 
 	const std::string& getId() const noexcept { return id_; }
 	const std::string& getUserId() const noexcept{ return userId_; }

@@ -6,7 +6,7 @@
 class JsonLogEntryRepository : public JsonRepositoryBase<LogEntry, LogEntryMapper>, public ILogEntryInterface {
 public:
 	explicit JsonLogEntryRepository(std::string dbDir)
-		: JsonRepositoryBase(std::move(dbDir) + "logs.json") {
+		: JsonRepositoryBase(std::move(dbDir) + "/logs.json") {
 	}
 
 	std::vector<std::unique_ptr<LogEntry>> findUserLogs(const std::string& userId) const {

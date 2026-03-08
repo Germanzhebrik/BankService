@@ -22,7 +22,7 @@ public:
 	Transaction(std::string fromId,
 		std::string toId,
 		double amount, TransactionType type)
-		: Transaction(UUID::generate(), std::move(fromId), std::move(toId), amount, std::time_t(nullptr), type) {}
+		: Transaction(MYUUID::generate(), std::move(fromId), std::move(toId), amount, std::time(nullptr), type) { }
 
 	const std::string& getId() const noexcept { return id_; }
 	const std::string& getFromId() const noexcept { return fromId_; }

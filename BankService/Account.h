@@ -19,7 +19,7 @@ public:
 	//Business ctor
 	Account(std::string clientId,
 		std::string bankId)
-		: Account(UUID::generate(), std::move(clientId), std::move(bankId), 0.0, false, false) {}
+		: Account(MYUUID::generate(), std::move(clientId), std::move(bankId), 0.0, false, false) {}
 
 	void Deposit(double amount) {
 		if (closed_) throw std::runtime_error("Account closed");

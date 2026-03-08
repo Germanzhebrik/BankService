@@ -1,6 +1,6 @@
 #pragma once
 #include <utility>
-#include "Utils/UUID.h"
+#include "UUID.h"
 
 class Bank {
 public:
@@ -8,7 +8,7 @@ public:
 		std::string name)
 		: id_(std::move(id)), name_(std::move(name)) {}
 	Bank(std::string name)
-		: Bank(UUID::generate(), std::move(name)) {}
+		: Bank(MYUUID::generate(), std::move(name)) {}
 
 	const std::string& getId() const { return id_; }
 	const std::string& getName() const { return name_; }

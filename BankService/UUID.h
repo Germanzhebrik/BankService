@@ -5,11 +5,11 @@
 
 using uuid = boost::uuids::uuid;
 
-class UUID 
+class MYUUID 
 {
 public:
-	UUID() : _u(boost::uuids::random_generator()()) {}
-	UUID(const uuid& u) : _u(u) {}
+	MYUUID() : _u(boost::uuids::random_generator()()) {}
+	MYUUID(const uuid& u) : _u(u) {}
 	static std::string generate() {
 		boost::uuids::random_generator gen;
 		boost::uuids::uuid u = gen();
