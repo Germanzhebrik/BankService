@@ -4,12 +4,16 @@
 
 class Deposit {
 public:
-	Deposit(std::string clientId, double interestRate)
-		: id_(UUID::generate()), clientId_(clientId),
-		balance_(0.0), interestRate_(interestRate),
-		blocked_(false), closed_(false)
-	{
-	}
+	Deposit(const std::string& id,
+			const std::string& clientId,
+			double balance, double interestRate,
+			bool blocked, bool closed)
+		: id_(id), clientId_(clientId),
+		  balance_(balance), interestRate_(interestRate),
+		  blocked_(blocked), closed_(closed) {}
+	Deposit(const std::string& clientId, double interestRate)
+		: Deposit(UUID::generate(), clientId, 0.0, interestRate, false, false) {}
+
 	void deposit(double amount) {
 		if (closed_) throw std::runtime_error("Deposit close");
 		if (blocked_) throw std::runtime_error("Deposit block");

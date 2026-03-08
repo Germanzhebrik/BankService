@@ -9,12 +9,17 @@ enum SalaryRequestStatus {
 
 class SalaryRequest {
 public:
+	SalaryRequest(const std::string& id,
+		const std::string& clientId,
+		const std::string& enterpriseId,
+		SalaryRequestStatus status)
+		: id_(id),
+		  clientId_(clientId), enterpriseId_(enterpriseId), 
+		  status_(status)
+	{}
 	SalaryRequest(const std::string& clientId,
 		const std::string& enterpriseId)
-		: id_(UUID::generate()),
-		  clientId_(clientId), enterpriseId_(enterpriseId), 
-		  status_(SalaryRequestStatus::PENDING)
-	{}
+		: SalaryRequest(UUID::generate(), clientId, enterpriseId, SalaryRequestStatus::PENDING) {}
 
 	void approve() noexcept { status_ = SalaryRequestStatus::APPROVED; }
 	void reject() noexcept { status_ = SalaryRequestStatus::REJECTED; }

@@ -1,9 +1,13 @@
 #pragma once
 #include "User.h"
 
-class Client : public User{
+class Manager : public User{
 public:
-	Client(const std::string& login,
+	Manager(const std::string& id,
+		const std::string& login,
 		const std::string& passwordHash)
 		: User(login, passwordHash, MANAGER) {}
+	Manager(const std::string& login,
+		const std::string& passwordHash)
+		: Manager(UUID::generate(), login, passwordHash) {}
 };

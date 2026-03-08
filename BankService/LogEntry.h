@@ -4,12 +4,18 @@
 
 class LogEntry {
 public:
+	LogEntry(const std::string& id,
+		const std::string& userId,
+		const std::string& action,
+		const std::time_t& timestamp)
+		: id_(id),
+		  userId_(userId), action_(action),
+		timestamp_(timestamp)
+	{}
 	LogEntry(const std::string& userId,
 		const std::string& action)
-		: id_(UUID::generate()),
-		  userId_(userId), action_(action),
-		timestamp_(std::time_t(nullptr))
-	{}
+		: LogEntry(UUID::generate(), userId, action, std::time_t(nullptr)) {}
+
 	std::string getId() const noexcept { return id_; }
 
 private:

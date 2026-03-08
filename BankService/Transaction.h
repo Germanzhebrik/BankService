@@ -10,13 +10,20 @@ enum TransactionType {
 
 class Transaction{
 public:
-	Transaction(const std::string& fromId,
+	Transaction(const std::string& id,
+		const std::string& fromId,
 		const std::string& toId,
 		double amount,
+		const std::time_t& timestamp,
 		TransactionType type)
-		: id_(UUID::generate()), fromId_(fromId), toId_(toId),
-		amount_(amount), timestamp_(std::time(nullptr)),
+		: id_(id), fromId_(fromId), toId_(toId),
+		amount_(amount), timestamp_(timestamp),
 		type_(type) {}
+	Transaction(const std::string& fromId,
+		const std::string& toId,
+		double amount, TransactionType type)
+		: Transaction(UUID::generate(), fromId, toId, amount, std::time_t(nullptr), type) {}
+
 	std::string getId() const noexcept { return id_; }
 
 private:

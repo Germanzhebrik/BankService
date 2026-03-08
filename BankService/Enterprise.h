@@ -6,11 +6,15 @@
 
 class Enterprise {
 public:
-	Enterprise(const std::string& name)
-		: id_(UUID::generate()),
+	Enterprise(const std::string& id,
+		const std::string& name,
+		const std::vector<std::string>& employeeIds)
+		: id_(id),
 		name_(name),
-		employeeIds_({}) {}
-	
+		employeeIds_(employeeIds) {}
+	Enterprise(const std::string& name)
+		: Enterprise(UUID::generate(), name, {}) {}
+
 	void addEmployee(const std::string& id) {
 		employeeIds_.push_back(id);
 	}

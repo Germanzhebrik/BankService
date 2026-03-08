@@ -1,0 +1,8 @@
+#pragma once
+#include "IBaseInterface.h"
+#include "LogEntry.h"
+
+class ILogEntryInterface : public IBaseInterface<LogEntry>{
+public:
+	virtual std::vector<std::unique_ptr<LogEntry>> findUserLogs(const std::string& userId) = 0;
+};

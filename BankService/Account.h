@@ -4,13 +4,22 @@
 
 class Account {
 public:
+	// Persistence ctor
+	Account(const std::string& id,
+		const std::string& clientId,
+		const std::string& bankId,
+		double balance,
+		bool blocked, bool closed)
+		: id_(id),
+		  clientId_(clientId), bankId_(bankId),
+		  balance_(balance), 
+		  blocked_(blocked), closed_(closed)
+	{}
+	//Business ctor
 	Account(const std::string& clientId,
 		const std::string& bankId)
-		: id_(UUID::generate()),
-		  clientId_(clientId), bankId_(bankId),
-		  balance_(0.0), 
-		  blocked_(false), closed_(false)
-	{}
+		: Account(UUID::generate(), clientId, bankId, 0.0, false, false) {}
+
 	void Deposit(double amount) {
 		if (closed_) throw std::runtime_error("Account closed");
 		if (blocked_) throw std::runtime_error("Account blocked");
