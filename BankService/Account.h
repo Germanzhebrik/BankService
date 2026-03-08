@@ -1,24 +1,25 @@
 #pragma once
-#include "UUID.h"
+#include <utility>
 #include <stdexcept>
+#include "UUID.h"
 
 class Account {
 public:
 	// Persistence ctor
-	Account(const std::string& id,
-		const std::string& clientId,
-		const std::string& bankId,
+	Account(std::string id,
+		std::string clientId,
+		std::string bankId,
 		double balance,
 		bool blocked, bool closed)
-		: id_(id),
-		  clientId_(clientId), bankId_(bankId),
+		: id_(std::move(id)),
+		  clientId_(std::move(clientId)), bankId_(std::move(bankId)),
 		  balance_(balance), 
 		  blocked_(blocked), closed_(closed)
 	{}
 	//Business ctor
-	Account(const std::string& clientId,
-		const std::string& bankId)
-		: Account(UUID::generate(), clientId, bankId, 0.0, false, false) {}
+	Account(std::string clientId,
+		std::string bankId)
+		: Account(UUID::generate(), std::move(clientId), std::move(bankId), 0.0, false, false) {}
 
 	void Deposit(double amount) {
 		if (closed_) throw std::runtime_error("Account closed");
@@ -38,9 +39,12 @@ public:
 	void unblock() noexcept { blocked_ = false; }
 	void close() noexcept { closed_ = true; }
 
+	const std::string& getId() const noexcept { return id_; }
+	const std::string& getClientId() const noexcept { return clientId_; }
+	const std::string& getBankId() const noexcept { return bankId_; }
 	double getBalance() const noexcept { return balance_; }
-	std::string getClientId() const noexcept { return clientId_; }
-	std::string getId() const noexcept { return id_; }
+	bool isBlocked() const noexcept { return blocked_; }
+	bool isClosed() const noexcept { return closed_; }
 private:
 	std::string id_;
 	std::string clientId_;

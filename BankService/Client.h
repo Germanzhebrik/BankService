@@ -3,15 +3,15 @@
 
 class Client : public User {
 public:
-	Client(const std::string& id,
-		const std::string login,
-		const std::string passwordHash, bool approved)
-		: User(id, login, passwordHash, Role::CLIENT),
+	Client(std::string id,
+		std::string login,
+		std::string passwordHash, bool approved)
+		: User(std::move(id), std::move(login), std::move(passwordHash), Role::CLIENT),
 		  approved_(approved)
 	{}
-	Client(const std::string login,
-		const std::string passwordHash)
-		: Client(UUID::generate(), login, passwordHash, false) {}
+	Client(std::string login,
+		std::string passwordHash)
+		: Client(UUID::generate(), std::move(login), std::move(passwordHash), false) {}
 
 	bool isApproved() const { return approved_; }
 	void Approve() { approved_ = true; }

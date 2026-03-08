@@ -5,39 +5,53 @@
 #include "Client.h"
 #include "Manager.h"
 #include "Admin.h"
-#include "RoleUtils.h"
+#include "EnumUtils.h"
 
 class UserMapper {
 public:
 	static nlohmann::json toJson(const User& user) {
-		nlohmann::json j;
+		nlohmann::json j = {
+			{"id", user.getId()},
+			{"login", user.getLogin()},
+			{"passwordHash", user.getPasswordHash()},
+			{"role", RoleUtils::roleToString(user.getRole())}
+		};
 
-		j["id"] = user.GetId();
-		j["login"] = user.GetLogin();
-		j["passwordHash"] = user.GetPasswordHash();
-		j["role"] = user.getRole();
 		if (user.getRole() == Role::CLIENT) {
 			const Client& client = dynamic_cast<const Client&>(user);
 			j["approved"] = client.isApproved();
 		}
-		
+
 		return j;
 	}
 
 	static std::unique_ptr<User> fromJson(const nlohmann::json& j) {
-		std::string id = j.at("id");
-		std::string login = j.at("login");
-		std::string passHash = j.at("passwordHash");
-		Role role = RoleUtils::stringToRole(j.at("role"));
-
-		if (role == Role::CLIENT) {
-			bool approved = j.at("approved").get<bool>();
-			return std::make_unique<Client>(id, login, passHash, approved);
+		try {
+			Role role = RoleUtils::stringToRole(j.at("role").get<std::string>());
+			if (role == Role::CLIENT) {
+				return std::make_unique<Client>(
+					j.at("id").get<std::string>(),
+					j.at("login").get<std::string>(),
+					j.at("passwordHash").get<std::string>(),
+					j.at("approved").get<bool>()
+				);
+			}
+			else if (role == Role::MANAGER) {
+				return std::make_unique<Manager>(
+					j.at("id").get<std::string>(),
+					j.at("login").get<std::string>(),
+					j.at("passwordHash").get<std::string>()
+				);
+			}
+			else
+				return std::make_unique<Admin>(
+					j.at("id").get<std::string>(),
+					j.at("login").get<std::string>(),
+					j.at("passwordHash").get<std::string>()
+				);
 		}
-		else if (role == Role::MANAGER) {
-			return std::make_unique<Manager>(id, login, passHash);
+		catch (const nlohmann::json::exception& e) {
+			throw std::runtime_error("User JSON parsing error: " + std::string(e.what()));
 		}
-		else
-			return std::make_unique<Admin>(id, login, passHash);
 	}
 };

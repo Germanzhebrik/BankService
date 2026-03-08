@@ -3,14 +3,14 @@
 
 class Bank {
 public:
-	Bank(const std::string& id,
-		const std::string& name)
-		: id_(id), name_(name) {}
-	Bank(const std::string& name)
-		: Bank(UUID::generate(), name) {}
+	Bank(std::string id,
+		std::string name)
+		: id_(std::move(id)), name_(std::move(name)) {}
+	Bank(std::string name)
+		: Bank(UUID::generate(), std::move(name)) {}
 
-	std::string GetId() const { return id_; }
-	std::string GetName() const { return name_; }
+	const std::string& getId() const { return id_; }
+	const std::string& getName() const { return name_; }
 private:
 	std::string id_;
 	std::string name_;

@@ -1,22 +1,26 @@
 #pragma once
-#include "UUID.h"
+#include <utility>
 #include <vector>
 #include <algorithm>
 #include <stdexcept>
+#include "UUID.h"
 
 class Enterprise {
 public:
-	Enterprise(const std::string& id,
-		const std::string& name,
-		const std::vector<std::string>& employeeIds)
-		: id_(id),
-		name_(name),
-		employeeIds_(employeeIds) {}
-	Enterprise(const std::string& name)
-		: Enterprise(UUID::generate(), name, {}) {}
+	Enterprise(std::string id,
+		std::string name,
+		 std::vector<std::string> employeeIds)
+		: id_(std::move(id)),
+		name_(std::move(name)),
+		employeeIds_(std::move(employeeIds)) {}
+	Enterprise(std::string name)
+		: Enterprise(UUID::generate(), std::move(name), {}) {}
 
 	void addEmployee(const std::string& id) {
 		employeeIds_.push_back(id);
+	}
+	void addEmployee(std::string&& id) {
+		employeeIds_.push_back(std::move(id));
 	}
 	void deleteEmployee(const std::string& id) {
 		if (employeeIds_.empty()) 
@@ -26,8 +30,9 @@ public:
 			throw std::runtime_error("No such employee to delete on enterprise");
 		employeeIds_.erase(it);
 	}
-	std::string getId() const noexcept { return id_; }
-	std::string getName() const noexcept { return name_; }
+	const std::string& getId() const noexcept { return id_; }
+	const std::string& getName() const noexcept { return name_; }
+	const std::vector<std::string>& getEmployeeIds() const noexcept{ return employeeIds_; }
 private:
 	std::string id_;
 	std::string name_;

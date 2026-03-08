@@ -1,18 +1,19 @@
 #pragma once
-#include "UUID.h"
+#include <utility>
 #include <stdexcept>
+#include "UUID.h"
 
 class Deposit {
 public:
-	Deposit(const std::string& id,
-			const std::string& clientId,
+	Deposit(std::string id,
+			std::string clientId,
 			double balance, double interestRate,
 			bool blocked, bool closed)
-		: id_(id), clientId_(clientId),
+		: id_(std::move(id)), clientId_(std::move(clientId)),
 		  balance_(balance), interestRate_(interestRate),
 		  blocked_(blocked), closed_(closed) {}
-	Deposit(const std::string& clientId, double interestRate)
-		: Deposit(UUID::generate(), clientId, 0.0, interestRate, false, false) {}
+	Deposit(std::string clientId, double interestRate)
+		: Deposit(UUID::generate(), std::move(clientId), 0.0, interestRate, false, false) {}
 
 	void deposit(double amount) {
 		if (closed_) throw std::runtime_error("Deposit close");
@@ -35,10 +36,12 @@ public:
 	void unblock() noexcept { blocked_ = false; }
 	void close() noexcept { closed_ = true; }
 
-	std::string getClientId() const noexcept { return clientId_; }
-	std::string getId() const noexcept { return id_; }
+	const std::string& getClientId() const noexcept { return clientId_; }
+	const std::string& getId() const noexcept { return id_; }
 	double getBalance() const noexcept { return balance_; }
-
+	double getInterestRate() const noexcept { return interestRate_;  }
+	bool isBlocked() const noexcept { return blocked_; }
+	bool isClosed() const noexcept { return closed_; }
 private:
 	std::string id_;
 	std::string clientId_;

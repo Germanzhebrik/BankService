@@ -1,12 +1,13 @@
 #pragma once
+#include <utility>
 #include "User.h"
 
 class Admin : public User {
-	Admin(const std::string id,
-		const std::string& login,
-		const std::string& passwordHash) 
-		: User(id, login, passwordHash, ADMIN) {}
-	Admin(const std::string& login,
-		const std::string& passwordHash)
-		: Admin(UUID::generate(), login, passwordHash) {}
+	Admin(std::string id,
+		std::string login,
+		std::string passwordHash) 
+		: User(std::move(id), std::move(login), std::move(passwordHash), ADMIN) {}
+	Admin(std::string login,
+		std::string passwordHash)
+		: Admin(UUID::generate(), std::move(login), std::move(passwordHash)) {}
 };

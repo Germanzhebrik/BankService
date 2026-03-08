@@ -10,29 +10,29 @@ enum Role {
 
 class User {
 public:
-	User(const std::string& id,
-		const std::string& login,
-		const std::string& passwordHash,
+	User(std::string id,
+		std::string login,
+		std::string passwordHash,
 		Role role)
-		: id_(id),
-		login_(login),
-		passwordHash_(passwordHash),
+		: id_(std::move(id)),
+		login_(std::move(login)),
+		passwordHash_(std::move(passwordHash)),
 		role_(role)
 	{}
-	User(const std::string& login,
-		const std::string& passwordHash,
+	User(std::string login,
+		std::string passwordHash,
 		Role role)
 		: id_(UUID::generate()),
-		login_(login),
-		passwordHash_(passwordHash),
+		login_(std::move(login)),
+		passwordHash_(std::move(passwordHash)),
 		role_(role)
 	{}
 
 	virtual ~User() = default;
 
-	std::string GetId() const noexcept { return id_; }
-	std::string GetLogin() const noexcept { return login_; }
-	std::string GetPasswordHash() const noexcept { return passwordHash_; }
+	const std::string& getId() const noexcept { return id_; }
+	const std::string& getLogin() const noexcept { return login_; }
+	const std::string& getPasswordHash() const noexcept { return passwordHash_; }
 	Role getRole() const noexcept { return role_; }
 protected:
 	std::string id_;

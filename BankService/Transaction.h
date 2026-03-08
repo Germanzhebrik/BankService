@@ -10,22 +10,26 @@ enum TransactionType {
 
 class Transaction{
 public:
-	Transaction(const std::string& id,
-		const std::string& fromId,
-		const std::string& toId,
+	Transaction(std::string id,
+		std::string fromId,
+		std::string toId,
 		double amount,
-		const std::time_t& timestamp,
+		std::time_t timestamp,
 		TransactionType type)
-		: id_(id), fromId_(fromId), toId_(toId),
-		amount_(amount), timestamp_(timestamp),
+		: id_(std::move(id)), fromId_(std::move(fromId)), toId_(std::move(toId)),
+		amount_(amount), timestamp_(std::move(timestamp)),
 		type_(type) {}
-	Transaction(const std::string& fromId,
-		const std::string& toId,
+	Transaction(std::string fromId,
+		std::string toId,
 		double amount, TransactionType type)
-		: Transaction(UUID::generate(), fromId, toId, amount, std::time_t(nullptr), type) {}
+		: Transaction(UUID::generate(), std::move(fromId), std::move(toId), amount, std::time_t(nullptr), type) {}
 
-	std::string getId() const noexcept { return id_; }
-
+	const std::string& getId() const noexcept { return id_; }
+	const std::string& getFromId() const noexcept { return fromId_; }
+	const std::string& getToId() const noexcept { return toId_; }
+	double getAmount() const noexcept { return amount_; }
+	std::time_t getTimestamp() const noexcept { return timestamp_; }
+	TransactionType getTransactionType() const noexcept { return type_; }
 private:
 	std::string id_;
 	std::string fromId_;

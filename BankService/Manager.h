@@ -1,13 +1,14 @@
 #pragma once
+#include <utility>
 #include "User.h"
 
 class Manager : public User{
 public:
-	Manager(const std::string& id,
-		const std::string& login,
-		const std::string& passwordHash)
-		: User(login, passwordHash, MANAGER) {}
-	Manager(const std::string& login,
-		const std::string& passwordHash)
-		: Manager(UUID::generate(), login, passwordHash) {}
+	Manager(std::string id,
+		std::string login,
+		std::string passwordHash)
+		: User(std::move(login), std::move(passwordHash), MANAGER) {}
+	Manager(std::string login,
+		std::string passwordHash)
+		: Manager(UUID::generate(), std::move(login), std::move(passwordHash)) {}
 };
