@@ -4,5 +4,5 @@
 
 class ILogEntryInterface : public IBaseInterface<LogEntry>{
 public:
-	virtual std::vector<std::unique_ptr<LogEntry>> findUserLogs(const std::string& userId) = 0;
+	virtual std::vector<std::unique_ptr<LogEntry>> findUserLogs(const std::string& userId) const = 0;
 };

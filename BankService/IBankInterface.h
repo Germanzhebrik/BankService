@@ -3,7 +3,7 @@
 #include "IBaseInterface.h"
 #include "Bank.h"
 
-class IBankInterface : public IBaseInterface<Bank> {
+class IBankInterface : virtual public IBaseInterface<Bank> {
 public:
 	virtual std::unique_ptr<Bank> findByName(const std::string& name) = 0;
 };

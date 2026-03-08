@@ -1,0 +1,18 @@
+#pragma once
+#include "JsonRepositoryBase.h"
+#include "IEnterpriseInterface.h"
+#include "EnterpriseMapper.h"
+
+class JsonEnterpriseRepository : public JsonRepositoryBase<Enterprise, EnterpriseMapper>, public IEnterpriseInterface {
+public:
+    explicit JsonEnterpriseRepository(std::string dbDir)
+        : JsonRepositoryBase(std::move(dbDir) + "/enterprises.json") {
+    }
+
+    std::unique_ptr<Enterprise> findEnterprise(const std::string& name) const override {
+        std::shared_lock lock(this->mutex_);
+        auto it = std::find_if(data_.begin(), data_.end(),
+            [&name](const auto& e) { return e->getName() == name; });
+        return (it != data_.end()) ? clone(**it) : nullptr;
+    }
+};
