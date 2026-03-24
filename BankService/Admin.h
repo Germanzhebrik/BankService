@@ -6,9 +6,11 @@ class Admin : public User {
 public:
 	Admin(std::string id,
 		std::string login,
-		std::string passwordHash) 
-		: User(std::move(id), std::move(login), std::move(passwordHash), ADMIN) {}
+		std::string passwordHash,
+		std::string salt)
+		: User(std::move(id), std::move(login), std::move(passwordHash), std::move(salt), ADMIN) {}
 	Admin(std::string login,
-		std::string passwordHash)
-		: Admin(MYUUID::generate(), std::move(login), std::move(passwordHash)) {}
+		std::string passwordHash,
+		std::string salt)
+		: Admin(MYUUID::generate(), std::move(login), std::move(passwordHash), std::move(salt)) {}
 };

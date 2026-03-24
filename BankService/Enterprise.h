@@ -9,12 +9,14 @@ class Enterprise {
 public:
 	Enterprise(std::string id,
 		std::string name,
-		 std::vector<std::string> employeeIds)
+		double salary,
+		std::vector<std::string> employeeIds)
 		: id_(std::move(id)),
 		name_(std::move(name)),
+		salaryAmount_(salary),
 		employeeIds_(std::move(employeeIds)) {}
-	Enterprise(std::string name)
-		: Enterprise(MYUUID::generate(), std::move(name), {}) {}
+	Enterprise(std::string name, double salary)
+		: Enterprise(MYUUID::generate(), std::move(name), salary, {}) {}
 
 	void addEmployee(const std::string& id) {
 		employeeIds_.push_back(id);
@@ -32,9 +34,11 @@ public:
 	}
 	const std::string& getId() const noexcept { return id_; }
 	const std::string& getName() const noexcept { return name_; }
+	double getSalaryAmount() const noexcept { return salaryAmount_; }
 	const std::vector<std::string>& getEmployeeIds() const noexcept{ return employeeIds_; }
 private:
 	std::string id_;
 	std::string name_;
+	double salaryAmount_;
 	std::vector<std::string> employeeIds_;
 };

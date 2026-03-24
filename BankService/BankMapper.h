@@ -8,7 +8,8 @@ public:
 	static nlohmann::json toJson(const Bank& bank) {
 		return nlohmann::json{
 			{"id", bank.getId() },
-			{"name", bank.getName() }
+			{"name", bank.getName() },
+			{"interestRate", bank.getInterestRate() }
 		};
 	}
 
@@ -16,7 +17,8 @@ public:
 		try {
 			return std::make_unique<Bank>(
 				j.at("id").get<std::string>(),
-				j.at("name").get<std::string>()
+				j.at("name").get<std::string>(),
+				j.at("interestRate").get<double>()
 			);
 		}
 		catch (const nlohmann::json::exception& e) {

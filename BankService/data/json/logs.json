@@ -1,0 +1,20 @@
+[
+    {
+        "action": "User registered as CLIENT",
+        "id": "12a813f6-09c4-400e-8b20-6ac4c8de9e16",
+        "timestamp": 1774297744,
+        "userId": "9d4eec9c-9f62-4bf2-a639-6a4e0bc64dae"
+    },
+    {
+        "action": "User registered as CLIENT",
+        "id": "3e683f7d-207b-4978-94ac-6b88a2531aa3",
+        "timestamp": 1774297958,
+        "userId": "5565434b-92b9-4349-bfa7-be8e6a011b76"
+    },
+    {
+        "action": "User registered as MANAGER",
+        "id": "57ad1840-8144-444f-9399-bd4a83034f1e",
+        "timestamp": 1774298264,
+        "userId": "714f2d6d-63ae-40f7-9c67-bc5308762556"
+    }
+]

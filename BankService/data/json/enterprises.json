@@ -1,0 +1,32 @@
+[
+    {
+        "employeeIds": [],
+        "id": "c0da1516-3939-4e49-9561-24b2264dd3f1",
+        "name": "Yandex",
+        "salaryAmount": 1000.0
+    },
+    {
+        "employeeIds": [],
+        "id": "28aa0a1d-75ea-4872-8623-d02a86dfcfdf",
+        "name": "Innowise",
+        "salaryAmount": 560.0
+    },
+    {
+        "employeeIds": [],
+        "id": "dc9e063b-19bd-41c7-b891-c47792195544",
+        "name": "Modsen",
+        "salaryAmount": 740.0
+    },
+    {
+        "employeeIds": [],
+        "id": "a41380f8-9e17-439f-847d-2bb0e8e30aac",
+        "name": "SoftTeco",
+        "salaryAmount": 870.0
+    },
+    {
+        "employeeIds": [],
+        "id": "beb61cc5-80dd-42f7-96de-f01f0526eda9",
+        "name": "EPAM",
+        "salaryAmount": 1230.0
+    }
+]

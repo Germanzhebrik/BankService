@@ -9,6 +9,7 @@ public:
 		return nlohmann::json{
 			{ "id", dep.getId()},
 			{ "clientId", dep.getClientId()},
+			{ "bankId", dep.getBankId()},
 			{ "balance", dep.getBalance() },
 			{ "interestRate", dep.getInterestRate() },
 			{ "blocked", dep.isBlocked() },
@@ -28,6 +29,7 @@ public:
 			return std::make_unique<Deposit>(
 				j.at("id").get<std::string>(),
 				j.at("clientId").get<std::string>(),
+				j.at("bankId").get<std::string>(),
 				balance, interestRate,
 				j.at("blocked").get<bool>(),
 				j.at("closed").get<bool>()

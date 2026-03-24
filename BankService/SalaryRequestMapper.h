@@ -11,7 +11,8 @@ public:
 			{"id", req.getId() },
 			{"clientId", req.getClientId()},
 			{"enterpriseId", req.getEnterpriseId()},
-			{"status", SalaryRequestStatusUtils::salaryRequestStatusToString(req.getStatus()) }
+			{"amount", req.getAmount()},
+			{"status", SalaryRequestStatusUtils::salaryRequestStatusToString(req.getStatus())}
 		};
 	}
 
@@ -21,6 +22,7 @@ public:
 				j.at("id").get<std::string>(),
 				j.at("clientId").get<std::string>(),
 				j.at("enterpriseId").get<std::string>(),
+				j.at("amount").get<double>(),
 				SalaryRequestStatusUtils::stringToSalaryRequestStatus(j.at("status"))
 			);
 		}

@@ -10,6 +10,7 @@ namespace RoleUtils {
 		if (str == "CLIENT") return Role::CLIENT;
 		if (str == "MANAGER") return Role::MANAGER;
 		if (str == "ADMIN") return Role::ADMIN;
+		throw std::runtime_error("Error in stringToRole");
 	}
 
 	inline std::string roleToString(Role role) {
@@ -29,6 +30,7 @@ namespace SalaryRequestStatusUtils {
 		if (str == "PENDING") return SalaryRequestStatus::PENDING;
 		if (str == "APPROVED") return SalaryRequestStatus::APPROVED;
 		if (str == "REJECTED") return SalaryRequestStatus::REJECTED;
+		throw std::runtime_error("Error in stringToSalaryRequestStatus");
 	}
 
 	inline std::string salaryRequestStatusToString(SalaryRequestStatus status) {
@@ -49,6 +51,7 @@ namespace TransactionTypeUtils {
 		if (str == "DEPOSIT_ACCUMULATION") return TransactionType::DEPOSIT_ACCUMULATION;
 		if (str == "SALARY") return TransactionType::SALARY;
 		if (str == "TRANSFER") return TransactionType::TRANSFER;
+		throw std::runtime_error("Error in stringToTransactionType");
 	}
 
 	inline std::string transactionTypeToString(TransactionType type) {

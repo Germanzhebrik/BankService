@@ -12,17 +12,25 @@ public:
     std::vector<std::unique_ptr<Transaction>> findToIdTransactions(const std::string& ID) const override {
         std::shared_lock lock(this->mutex_);
         std::vector<std::unique_ptr<Transaction>> result;
-        for (const auto& t : data_) {
+        for (const auto& t : this->data_) {
             if (t->getToId() == ID) result.push_back(clone(*t));
         }
         return result;
     }
-
     std::vector<std::unique_ptr<Transaction>> findFromIdTransactions(const std::string& ID) const override {
         std::shared_lock lock(this->mutex_);
         std::vector<std::unique_ptr<Transaction>> result;
-        for (const auto& t : data_) {
+        for (const auto& t : this->data_) {
             if (t->getFromId() == ID) result.push_back(clone(*t));
+        }
+        return result;
+    }
+    std::vector<std::unique_ptr<Transaction>> findAllIdTransactions(const std::string& ID) const override {
+        std::shared_lock lock(this->mutex_);
+        std::vector<std::unique_ptr<Transaction>> result;
+        for (const auto& t : this->data_) {
+            if (t->getFromId() == ID) result.push_back(clone(*t));
+            else if (t->getToId() == ID) result.push_back(clone(*t));
         }
         return result;
     }

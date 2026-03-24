@@ -13,7 +13,7 @@ public:
 		
 		std::vector<std::unique_ptr<Account>> result;
 		for (const auto& item : this->data_) {
-			if (item->getId() == clientId)
+			if (item->getClientId() == clientId)
 				result.push_back(clone(*item));
 		}
 		return result;
@@ -23,7 +23,7 @@ public:
 
 		std::vector<std::unique_ptr<Account>> result;
 		for (const auto& item : this->data_) {
-			if (item->getId() == bankId)
+			if (item->getBankId() == bankId)
 				result.push_back(clone(*item));
 		}
 		return result;

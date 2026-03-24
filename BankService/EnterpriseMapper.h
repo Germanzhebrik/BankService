@@ -9,6 +9,7 @@ public:
 		return nlohmann::json{
 			{ "id", enterprise.getId() },
 			{ "name", enterprise.getName() },
+			{ "salaryAmount", enterprise.getSalaryAmount()},
 			{ "employeeIds", enterprise.getEmployeeIds() }
 		};
 	}
@@ -18,6 +19,7 @@ public:
 			return std::make_unique<Enterprise>(
 				j.at("id").get<std::string>(),
 				j.at("name").get<std::string>(),
+				j.at("salaryAmount").get<double>(),
 				j.at("employeeIds").get<std::vector<std::string>>()
 			);
 		}

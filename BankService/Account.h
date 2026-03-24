@@ -21,7 +21,7 @@ public:
 		std::string bankId)
 		: Account(MYUUID::generate(), std::move(clientId), std::move(bankId), 0.0, false, false) {}
 
-	void Deposit(double amount) {
+	void deposit(double amount) {
 		if (closed_) throw std::runtime_error("Account closed");
 		if (blocked_) throw std::runtime_error("Account blocked");
 		if (amount <= 0)

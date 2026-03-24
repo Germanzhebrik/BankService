@@ -4,6 +4,23 @@ Server::Server(std::string ipAddress, int port, std::shared_ptr<StorageContext> 
 	: ipAddress_(std::move(ipAddress)), port_(port), storage_(storage),
 	  serverSocket_(INVALID_SOCKET), isRunning_(false)
 {
+	bankingService_ = std::make_unique<BankingService>(*storage);
+	authService_ = std::make_unique<AuthService>(*storage);
+
+	adminService_ = std::make_unique<AdminService>(*storage, *bankingService_);
+	managerService_ = std::make_unique<ManagerService>(*storage);
+	clientService_ = std::make_unique<ClientService>(*storage, *bankingService_);
+
+	requestController_ = std::make_unique<RequestController>(
+		*authService_,
+		*clientService_,
+		*managerService_,
+		*adminService_
+	);
+
+	backgroundWorker_ = std::make_unique<BankBackgroundWorker>(*bankingService_, *storage);
+	backgroundWorker_->start();
+
 	initWinSock();
 	setupSocket();
 }
@@ -52,7 +69,7 @@ void Server::start() {
 	int clientInfoSize = sizeof(clientInfo);
 
 	while (isRunning_) {
-		SOCKET clientConn = accept(serverSocket_, (sockaddr*)&clientConn, &clientInfoSize);
+		SOCKET clientConn = accept(serverSocket_, (sockaddr*)&clientInfo, &clientInfoSize);
 
 		if (clientConn == INVALID_SOCKET) {
 			if (!isRunning_) break;
@@ -61,7 +78,7 @@ void Server::start() {
 		}
 		std::cout << "Client connected successfully" << std::endl;
 
-		std::thread(&Server::handleClient, clientConn, storage_).detach();
+		std::thread(&Server::handleUser, this, clientConn).detach();
 	}
 }
 
@@ -73,8 +90,10 @@ void Server::stop() {
 	}
 }
 
-void Server::handleClient(SOCKET clientSocket, std::shared_ptr<StorageContext> storage) {
+void Server::handleUser(SOCKET clientSocket) {
 	char buffer[4096];
+	Session userSession;
+
 	try {
 		while (true) {
 			int bytesReceived = recv(clientSocket, buffer, sizeof(buffer) - 1, 0);
@@ -82,7 +101,10 @@ void Server::handleClient(SOCKET clientSocket, std::shared_ptr<StorageContext> s
 			if (bytesReceived > 0) {
 				buffer[bytesReceived] = '\0';
 				std::string clientMessage(buffer);
-				// message proccessing, given json's to services
+				
+				std::string responseStr = requestController_->execute(clientMessage, userSession);
+
+				send(clientSocket, responseStr.c_str(), responseStr.length(), 0);
 			}
 			else if (bytesReceived == 0) {
 				std::cout << "Client gracefully disconnected" << std::endl;

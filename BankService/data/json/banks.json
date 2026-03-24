@@ -1,0 +1,27 @@
+[
+    {
+        "id": "970dc654-993e-44e8-b0b2-229241b396c0",
+        "interestRate": 0.1,
+        "name": "Alpha bank"
+    },
+    {
+        "id": "3715f54e-ff35-444a-9425-12fa0cd75837",
+        "interestRate": 0.16,
+        "name": "Tinkoff bank"
+    },
+    {
+        "id": "1d92e931-6c39-4d72-93fa-5f55cba18722",
+        "interestRate": 0.13,
+        "name": "Belarusbank"
+    },
+    {
+        "id": "c19600d2-ef89-454d-be11-b15b8cb41243",
+        "interestRate": 0.11,
+        "name": "Sberbank"
+    },
+    {
+        "id": "89c7b40b-0384-4e06-b72e-ce3be8edce42",
+        "interestRate": 0.09,
+        "name": "Belinvestbank"
+    }
+]

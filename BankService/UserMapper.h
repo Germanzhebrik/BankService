@@ -14,6 +14,7 @@ public:
 			{"id", user.getId()},
 			{"login", user.getLogin()},
 			{"passwordHash", user.getPasswordHash()},
+			{"salt", user.getSalt()},
 			{"role", RoleUtils::roleToString(user.getRole())}
 		};
 
@@ -33,6 +34,7 @@ public:
 					j.at("id").get<std::string>(),
 					j.at("login").get<std::string>(),
 					j.at("passwordHash").get<std::string>(),
+					j.at("salt").get<std::string>(),
 					j.at("approved").get<bool>()
 				);
 			}
