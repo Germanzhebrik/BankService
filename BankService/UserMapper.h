@@ -42,14 +42,16 @@ public:
 				return std::make_unique<Manager>(
 					j.at("id").get<std::string>(),
 					j.at("login").get<std::string>(),
-					j.at("passwordHash").get<std::string>()
+					j.at("passwordHash").get<std::string>(),
+					j.at("salt").get<std::string>()
 				);
 			}
 			else
 				return std::make_unique<Admin>(
 					j.at("id").get<std::string>(),
 					j.at("login").get<std::string>(),
-					j.at("passwordHash").get<std::string>()
+					j.at("passwordHash").get<std::string>(),
+					j.at("salt").get<std::string>()
 				);
 		}
 		catch (const nlohmann::json::exception& e) {

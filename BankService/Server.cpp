@@ -91,7 +91,7 @@ void Server::stop() {
 }
 
 void Server::handleUser(SOCKET clientSocket) {
-	char buffer[4096];
+	char buffer[65536];
 	Session userSession;
 
 	try {

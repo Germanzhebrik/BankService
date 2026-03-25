@@ -129,7 +129,7 @@ public:
 				double amount = dep->getBalance() * dep->getInterestRate();
 				if (amount > 0) {
 					executeSystemPayment(
-						dep->getClientId(),
+						dep->getId(),
 						amount,
 						TransactionType::DEPOSIT_ACCUMULATION,
 						"Deposit accumulation"

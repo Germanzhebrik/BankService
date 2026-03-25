@@ -1,0 +1,978 @@
+[
+    {
+        "amount": 5.23,
+        "fromId": "SYSTEM",
+        "id": "331b7545-1fde-41c7-bd64-8ab5e34acf2e",
+        "timestamp": 1774363309,
+        "toId": "19356dae-d470-45fd-8b0b-5023a2be9a16",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 5.753,
+        "fromId": "SYSTEM",
+        "id": "b5ece8b5-6d4f-41ab-a110-bc54039f2b2b",
+        "timestamp": 1774363339,
+        "toId": "19356dae-d470-45fd-8b0b-5023a2be9a16",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 870.0,
+        "fromId": "SYSTEM",
+        "id": "21e66123-c9a1-423b-a03e-8cc0f32c5f71",
+        "timestamp": 1774364502,
+        "toId": "ff785a1b-3efd-4a92-8e8f-9fcbfb6466bd",
+        "type": "SALARY"
+    },
+    {
+        "amount": 870.0,
+        "fromId": "SYSTEM",
+        "id": "c237c8bf-53ac-45da-8f6a-01421404c430",
+        "timestamp": 1774364579,
+        "toId": "ff785a1b-3efd-4a92-8e8f-9fcbfb6466bd",
+        "type": "SALARY"
+    },
+    {
+        "amount": 870.0,
+        "fromId": "SYSTEM",
+        "id": "c498c402-e93f-473c-9e30-b18e490ba26e",
+        "timestamp": 1774365339,
+        "toId": "ff785a1b-3efd-4a92-8e8f-9fcbfb6466bd",
+        "type": "SALARY"
+    },
+    {
+        "amount": 870.0,
+        "fromId": "SYSTEM",
+        "id": "56ee1eeb-a689-453a-94ea-bcdc41888021",
+        "timestamp": 1774366056,
+        "toId": "ff785a1b-3efd-4a92-8e8f-9fcbfb6466bd",
+        "type": "SALARY"
+    },
+    {
+        "amount": 2000.0,
+        "fromId": "ff785a1b-3efd-4a92-8e8f-9fcbfb6466bd",
+        "id": "4b5bddad-2f04-4438-80d9-5eaf388c21b4",
+        "timestamp": 1774366403,
+        "toId": "cbca6e6e-290e-4093-a15f-48e89aa69e57",
+        "type": "TRANSFER"
+    },
+    {
+        "amount": 8.32,
+        "fromId": "SYSTEM",
+        "id": "e1c5e00a-10e6-4f10-98aa-af0cf78ccc01",
+        "timestamp": 1774367262,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 9.651200000000001,
+        "fromId": "SYSTEM",
+        "id": "a7308cfa-2eb1-4e89-b1ad-61a6594a86ac",
+        "timestamp": 1774367292,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 11.195392,
+        "fromId": "SYSTEM",
+        "id": "74577708-a4a1-426d-8bb0-8727fbc51940",
+        "timestamp": 1774367322,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 12.986654719999999,
+        "fromId": "SYSTEM",
+        "id": "c4b0d30f-6e6a-4539-a7c7-ac7c73592fca",
+        "timestamp": 1774367352,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 15.064519475200001,
+        "fromId": "SYSTEM",
+        "id": "c824abfd-316f-4935-bbbe-e8417a874af6",
+        "timestamp": 1774367382,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 17.474842591232,
+        "fromId": "SYSTEM",
+        "id": "c9f45f03-c73f-4720-be8c-1052e360f8a8",
+        "timestamp": 1774367412,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 20.27081740582912,
+        "fromId": "SYSTEM",
+        "id": "32db12ae-24bc-40f7-87b6-2d28907abfdf",
+        "timestamp": 1774367442,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 23.51414819076178,
+        "fromId": "SYSTEM",
+        "id": "05ef0382-c368-436b-97bc-0aced2246e7c",
+        "timestamp": 1774367472,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 27.276411901283666,
+        "fromId": "SYSTEM",
+        "id": "d9520146-c059-478b-8ccd-a1c1e02a367c",
+        "timestamp": 1774367502,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 31.64063780548905,
+        "fromId": "SYSTEM",
+        "id": "b049635d-18d0-4263-aa87-f8891078e4da",
+        "timestamp": 1774367532,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 36.7031398543673,
+        "fromId": "SYSTEM",
+        "id": "c49a1733-ca90-4b11-bf44-342ed6b5d6df",
+        "timestamp": 1774367562,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 42.57564223106607,
+        "fromId": "SYSTEM",
+        "id": "8eede32c-a7c4-4bc8-af5e-d5c481f35137",
+        "timestamp": 1774367592,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 49.38774498803664,
+        "fromId": "SYSTEM",
+        "id": "ac0e3012-fd05-49bb-bbf5-93f0525f36cd",
+        "timestamp": 1774367622,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 57.289784186122496,
+        "fromId": "SYSTEM",
+        "id": "a4b3d117-2d17-4797-86af-fe6b7c6541fe",
+        "timestamp": 1774367652,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 66.4561496559021,
+        "fromId": "SYSTEM",
+        "id": "5eff9f48-9463-4d7b-9b8b-ed4e10554b07",
+        "timestamp": 1774367682,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 77.08913360084644,
+        "fromId": "SYSTEM",
+        "id": "f7a9f3e5-b23b-498c-8d55-808d653b3b34",
+        "timestamp": 1774367712,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 89.42339497698187,
+        "fromId": "SYSTEM",
+        "id": "70c0c885-c941-4e34-9f09-224cc2d52c16",
+        "timestamp": 1774367742,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 103.73113817329897,
+        "fromId": "SYSTEM",
+        "id": "d93b5b00-6063-48b5-9e2e-cc3bcddb63dc",
+        "timestamp": 1774367772,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 120.32812028102681,
+        "fromId": "SYSTEM",
+        "id": "e07a15c0-d518-4fde-9733-73dd3e229594",
+        "timestamp": 1774367802,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 139.5806195259911,
+        "fromId": "SYSTEM",
+        "id": "910279f9-959c-441a-a6dc-ac5e5bd7c0e9",
+        "timestamp": 1774367832,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 161.91351865014968,
+        "fromId": "SYSTEM",
+        "id": "e76c5df8-602a-4d5f-9011-debac3d070de",
+        "timestamp": 1774367862,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 187.8196816341736,
+        "fromId": "SYSTEM",
+        "id": "edcab9b9-e460-47e6-a8ac-cf85053406f4",
+        "timestamp": 1774367892,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 217.8708306956414,
+        "fromId": "SYSTEM",
+        "id": "3be8901d-2250-408b-bce0-5b4413610730",
+        "timestamp": 1774367922,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 252.73016360694402,
+        "fromId": "SYSTEM",
+        "id": "0a6fe5b3-7f04-4715-a6af-5d6371af218a",
+        "timestamp": 1774367952,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 293.16698978405503,
+        "fromId": "SYSTEM",
+        "id": "c0c2c840-263f-412b-9f39-8731b7f47f37",
+        "timestamp": 1774367982,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 340.0737081495039,
+        "fromId": "SYSTEM",
+        "id": "01ec9011-c3ff-4b3b-a6fe-8c8404fe6d63",
+        "timestamp": 1774368012,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 394.48550145342455,
+        "fromId": "SYSTEM",
+        "id": "f20bbd95-4efc-42ec-9df0-ef17f1406594",
+        "timestamp": 1774368042,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 457.60318168597246,
+        "fromId": "SYSTEM",
+        "id": "4804069c-89d3-40ea-bdfc-f920d489112e",
+        "timestamp": 1774368072,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 530.8196907557281,
+        "fromId": "SYSTEM",
+        "id": "8bd34332-1942-4b18-bc0a-6121312073b1",
+        "timestamp": 1774368102,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 615.7508412766446,
+        "fromId": "SYSTEM",
+        "id": "632821a4-b6e7-4a1c-bd21-8adee9a72dd2",
+        "timestamp": 1774368132,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 714.2709758809077,
+        "fromId": "SYSTEM",
+        "id": "348c8b6e-4e04-480d-a848-5ae283ae08ed",
+        "timestamp": 1774368162,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 828.5543320218529,
+        "fromId": "SYSTEM",
+        "id": "6809c8b1-282b-4441-8222-2760eb1d63f7",
+        "timestamp": 1774368192,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 961.1230251453494,
+        "fromId": "SYSTEM",
+        "id": "a340b8c9-c53e-42fd-b457-0326238ee9a5",
+        "timestamp": 1774368222,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1114.9027091686053,
+        "fromId": "SYSTEM",
+        "id": "00697bbb-711a-4ce9-bfda-47ad458af5ce",
+        "timestamp": 1774368252,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1293.287142635582,
+        "fromId": "SYSTEM",
+        "id": "479249ab-49a6-4562-9838-4c9b1a7fb4ac",
+        "timestamp": 1774368282,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1500.2130854572752,
+        "fromId": "SYSTEM",
+        "id": "54bc6e90-82f5-4c85-aeb1-026ed6fcde05",
+        "timestamp": 1774368312,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1740.2471791304392,
+        "fromId": "SYSTEM",
+        "id": "9a2825ed-5f83-405c-8adc-756d5c4f4316",
+        "timestamp": 1774368342,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 2018.6867277913095,
+        "fromId": "SYSTEM",
+        "id": "f1afa398-b8c8-467e-94e4-dbf905a6c35b",
+        "timestamp": 1774368372,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 2341.676604237919,
+        "fromId": "SYSTEM",
+        "id": "4d7e72e1-9436-4425-be36-106ee5ee40db",
+        "timestamp": 1774368402,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 2716.3448609159864,
+        "fromId": "SYSTEM",
+        "id": "3228fc40-090a-4029-b260-aa27898aeeec",
+        "timestamp": 1774368432,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 3150.9600386625443,
+        "fromId": "SYSTEM",
+        "id": "da84ac6d-fbcb-48f1-80a8-90d8a5a0dc05",
+        "timestamp": 1774368462,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 3655.113644848551,
+        "fromId": "SYSTEM",
+        "id": "e274dc09-92d3-4e18-b447-d10de59c1143",
+        "timestamp": 1774368492,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 4239.93182802432,
+        "fromId": "SYSTEM",
+        "id": "675a6ebb-513e-4a3a-9cc9-eeab6924873b",
+        "timestamp": 1774368522,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 4918.32092050821,
+        "fromId": "SYSTEM",
+        "id": "07247eef-68e2-4453-beb2-cae4379e35bb",
+        "timestamp": 1774368552,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 5705.252267789524,
+        "fromId": "SYSTEM",
+        "id": "f91b2292-fd6d-4725-b767-4c751af929a9",
+        "timestamp": 1774368582,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 6618.092630635848,
+        "fromId": "SYSTEM",
+        "id": "6441b8fd-3cd9-4a27-bae8-e015549327bc",
+        "timestamp": 1774368612,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 7676.987451537583,
+        "fromId": "SYSTEM",
+        "id": "a462ef35-c1cd-4227-8522-19b42805b284",
+        "timestamp": 1774368642,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 8905.305443783596,
+        "fromId": "SYSTEM",
+        "id": "6c5135cc-e413-4ac5-a60c-083421a14390",
+        "timestamp": 1774368672,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 10330.154314788973,
+        "fromId": "SYSTEM",
+        "id": "c3bac182-cab4-4c0c-92f2-9b0c43ee0c96",
+        "timestamp": 1774368702,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 11982.979005155208,
+        "fromId": "SYSTEM",
+        "id": "c55ab69d-ce5a-4aee-8527-aba6ea7b8bb4",
+        "timestamp": 1774368732,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 13900.255645980042,
+        "fromId": "SYSTEM",
+        "id": "a281d1c3-f390-41a0-a3e4-c5c97b0a2197",
+        "timestamp": 1774368763,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 16124.296549336848,
+        "fromId": "SYSTEM",
+        "id": "ebdad6b8-0b6d-42e9-8923-5ea5ce57c58e",
+        "timestamp": 1774368793,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 18704.183997230746,
+        "fromId": "SYSTEM",
+        "id": "34bf74bb-cc9b-4710-a730-ca196a4c89c1",
+        "timestamp": 1774368823,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 21696.853436787664,
+        "fromId": "SYSTEM",
+        "id": "57645553-ebed-46fd-9ce6-4bdff756bc34",
+        "timestamp": 1774368853,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 25168.349986673693,
+        "fromId": "SYSTEM",
+        "id": "ff6e13f0-8cc8-47bc-b657-0c4f630f530f",
+        "timestamp": 1774384298,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 29195.285984541482,
+        "fromId": "SYSTEM",
+        "id": "2a6c4e8e-7246-47a3-a7af-5d557bb13d16",
+        "timestamp": 1774384328,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 33866.53174206812,
+        "fromId": "SYSTEM",
+        "id": "b6dd942d-face-4377-a450-f9e7b19467f9",
+        "timestamp": 1774384358,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 39285.17682079902,
+        "fromId": "SYSTEM",
+        "id": "38f77ef2-dfc6-4764-9671-13d169c6d745",
+        "timestamp": 1774384388,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 45570.80511212686,
+        "fromId": "SYSTEM",
+        "id": "4b583865-fb45-41a1-af7b-901f6fa61f58",
+        "timestamp": 1774384418,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 52862.13393006716,
+        "fromId": "SYSTEM",
+        "id": "ab44a90f-a3dd-453d-954d-d20a30c3ee48",
+        "timestamp": 1774384448,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 61320.07535887791,
+        "fromId": "SYSTEM",
+        "id": "8a064b35-3bcf-4a7a-ba31-d56fa44431d6",
+        "timestamp": 1774384562,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 71131.28741629838,
+        "fromId": "SYSTEM",
+        "id": "403ed0c1-5883-45ed-9b3b-9b78b7a3f365",
+        "timestamp": 1774384592,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 82512.29340290611,
+        "fromId": "SYSTEM",
+        "id": "1cf049f4-a487-4002-8178-4a725c7b45eb",
+        "timestamp": 1774384622,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 95714.2603473711,
+        "fromId": "SYSTEM",
+        "id": "aec0f01e-41cc-4c72-a9e6-679297b93472",
+        "timestamp": 1774384652,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 111028.54200295047,
+        "fromId": "SYSTEM",
+        "id": "8e982cb9-46b8-41d1-a705-9c6a762de2ab",
+        "timestamp": 1774384682,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 128793.10872342256,
+        "fromId": "SYSTEM",
+        "id": "6d0c7030-3632-48a4-813d-ee4f4956b770",
+        "timestamp": 1774384712,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 149400.00611917017,
+        "fromId": "SYSTEM",
+        "id": "ac8aa6e5-1def-4abd-814c-3f4152346a86",
+        "timestamp": 1774384742,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 173304.0070982374,
+        "fromId": "SYSTEM",
+        "id": "f5ce169c-2158-413f-b5e8-712408e9b393",
+        "timestamp": 1774384772,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 201032.64823395535,
+        "fromId": "SYSTEM",
+        "id": "ff4ef184-d2cc-4328-9e16-94178934826f",
+        "timestamp": 1774384802,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 233197.8719513882,
+        "fromId": "SYSTEM",
+        "id": "8db8b26c-c566-4b02-bc7f-ec79143da73d",
+        "timestamp": 1774384832,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 270509.5314636103,
+        "fromId": "SYSTEM",
+        "id": "867c99da-3d59-43f3-a202-790ca96de7d3",
+        "timestamp": 1774384862,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 313791.05649778794,
+        "fromId": "SYSTEM",
+        "id": "3e3668f1-4aab-4c34-8c47-c665b624b1f1",
+        "timestamp": 1774384924,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 363997.625537434,
+        "fromId": "SYSTEM",
+        "id": "51546ee2-f438-4b74-a96b-6af4b9a54011",
+        "timestamp": 1774384954,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 422237.2456234235,
+        "fromId": "SYSTEM",
+        "id": "1eb16729-8bf1-4593-b98f-f2d24a9184d4",
+        "timestamp": 1774384984,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 489795.20492317126,
+        "fromId": "SYSTEM",
+        "id": "63621f53-70e3-446f-b1cb-4dd71a68266c",
+        "timestamp": 1774385014,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 568162.4377108787,
+        "fromId": "SYSTEM",
+        "id": "124c76ed-ebe6-495b-a621-a19c6e9648e3",
+        "timestamp": 1774385044,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 659068.4277446193,
+        "fromId": "SYSTEM",
+        "id": "bee7f691-d44a-4c39-b7e1-a3a631d9ed3f",
+        "timestamp": 1774385074,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 764519.3761837584,
+        "fromId": "SYSTEM",
+        "id": "fdec359f-acde-4d79-bdd0-00237a39b706",
+        "timestamp": 1774385104,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 886842.4763731598,
+        "fromId": "SYSTEM",
+        "id": "565590ce-d0e7-4dbe-a873-b828f34443c1",
+        "timestamp": 1774385134,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1028737.2725928653,
+        "fromId": "SYSTEM",
+        "id": "dc821b43-425c-45ec-90ea-967b6b6097b8",
+        "timestamp": 1774385164,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1193335.2362077236,
+        "fromId": "SYSTEM",
+        "id": "a3741a9f-f658-45ad-a5da-b02c28856a39",
+        "timestamp": 1774385194,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1384268.8740009593,
+        "fromId": "SYSTEM",
+        "id": "58608b75-c105-4b68-aedc-25db3cacfe4b",
+        "timestamp": 1774385224,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1605751.893841113,
+        "fromId": "SYSTEM",
+        "id": "f1f87be1-8f06-44ce-8d5b-676782ce60b1",
+        "timestamp": 1774385254,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 1862672.196855691,
+        "fromId": "SYSTEM",
+        "id": "0833cb79-1acb-4dc2-bb23-91a7f31ee900",
+        "timestamp": 1774385285,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 2160699.7483526017,
+        "fromId": "SYSTEM",
+        "id": "fe93804b-a4f3-48a4-aa66-833880d4a05e",
+        "timestamp": 1774385315,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 2506411.708089018,
+        "fromId": "SYSTEM",
+        "id": "715cc963-d16e-4909-bf07-b908ac39cb2f",
+        "timestamp": 1774385345,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 2907437.5813832604,
+        "fromId": "SYSTEM",
+        "id": "c262a2a6-99cf-48ab-b6fe-2e478c3add2b",
+        "timestamp": 1774385375,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 3372627.5944045824,
+        "fromId": "SYSTEM",
+        "id": "fc827995-cdf1-4cc7-ada7-b675f81bab17",
+        "timestamp": 1774385405,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 3912248.0095093157,
+        "fromId": "SYSTEM",
+        "id": "60004f9b-0a30-4209-900c-f791183859d0",
+        "timestamp": 1774385435,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 4538207.691030807,
+        "fromId": "SYSTEM",
+        "id": "b17c159d-67af-4dd5-8230-d9b13afbbc9d",
+        "timestamp": 1774385465,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 5264320.9215957355,
+        "fromId": "SYSTEM",
+        "id": "e9aa3bf0-f754-489a-bb5b-15912c7a9ae1",
+        "timestamp": 1774385495,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 6106612.269051054,
+        "fromId": "SYSTEM",
+        "id": "1ff0b065-c479-47b7-8632-cf8710924b94",
+        "timestamp": 1774385525,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 7083670.232099222,
+        "fromId": "SYSTEM",
+        "id": "8d4afaab-836b-4ec7-9e14-e49f863cd36d",
+        "timestamp": 1774385555,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 8217057.469235097,
+        "fromId": "SYSTEM",
+        "id": "78a2b5b4-d706-47c0-bf4b-e36279abb4ee",
+        "timestamp": 1774385585,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 9531786.664312713,
+        "fromId": "SYSTEM",
+        "id": "f781892d-96b4-4083-b693-5fb668dd8747",
+        "timestamp": 1774385615,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 11056872.530602746,
+        "fromId": "SYSTEM",
+        "id": "350b7ec4-8a9c-4905-8645-9ffe4174b86c",
+        "timestamp": 1774385645,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 12825972.135499187,
+        "fromId": "SYSTEM",
+        "id": "a92f8dd5-fd1a-4aba-a1dc-bf5c6e0e2e78",
+        "timestamp": 1774385675,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 14878127.677179055,
+        "fromId": "SYSTEM",
+        "id": "2f751bb0-b4a4-49df-8085-f9b7ad7365a2",
+        "timestamp": 1774385706,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 17258628.105527703,
+        "fromId": "SYSTEM",
+        "id": "8d65155f-2a90-48d6-8420-65b8297b3b52",
+        "timestamp": 1774385736,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 20020008.602412134,
+        "fromId": "SYSTEM",
+        "id": "4fef21a0-fed6-418e-8dbd-82e747d19f28",
+        "timestamp": 1774385766,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 23223209.978798077,
+        "fromId": "SYSTEM",
+        "id": "2b64340a-0339-463f-969c-afe595ccfb8e",
+        "timestamp": 1774385796,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 26938923.57540577,
+        "fromId": "SYSTEM",
+        "id": "d7d13e1b-b3ac-45f4-9276-75bbd83dc5e3",
+        "timestamp": 1774385826,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 31249151.347470693,
+        "fromId": "SYSTEM",
+        "id": "4b1f1880-9cea-4576-b46c-047171756abf",
+        "timestamp": 1774385856,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 36249015.563066006,
+        "fromId": "SYSTEM",
+        "id": "3ce6c65d-6628-4a92-8866-364631134c34",
+        "timestamp": 1774385886,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 42048858.05315657,
+        "fromId": "SYSTEM",
+        "id": "58472edb-53e8-49b4-8aa1-5f506e74dbb0",
+        "timestamp": 1774385916,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 48776675.34166162,
+        "fromId": "SYSTEM",
+        "id": "00eba2cd-8758-4e53-844e-e4ef80d79c3f",
+        "timestamp": 1774385946,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 56580943.39632748,
+        "fromId": "SYSTEM",
+        "id": "8bdce4af-d1b1-4392-9937-69e2a7ec5aca",
+        "timestamp": 1774385976,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 65633894.339739874,
+        "fromId": "SYSTEM",
+        "id": "64e935b8-35fd-4a8b-b5de-a5dfd47494f5",
+        "timestamp": 1774386006,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 76135317.43409826,
+        "fromId": "SYSTEM",
+        "id": "9b333531-d990-4d58-8112-37dfb43c737b",
+        "timestamp": 1774386036,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 88316968.22355399,
+        "fromId": "SYSTEM",
+        "id": "4c5fb4b2-9525-4810-96f4-4ff394210406",
+        "timestamp": 1774386066,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 102447683.13932262,
+        "fromId": "SYSTEM",
+        "id": "bdedf9b4-4df0-417e-9cb2-1dcf16aaa28d",
+        "timestamp": 1774386097,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 118839312.44161426,
+        "fromId": "SYSTEM",
+        "id": "f0023e4b-950b-45d9-8dff-99e19cb51116",
+        "timestamp": 1774386127,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 2000.0,
+        "fromId": "cbca6e6e-290e-4093-a15f-48e89aa69e57",
+        "id": "fe9d2e2e-10ef-45d5-8d4f-8c80faa1fe60",
+        "timestamp": 1774386388,
+        "toId": "ff785a1b-3efd-4a92-8e8f-9fcbfb6466bd",
+        "type": "TRANSFER"
+    },
+    {
+        "amount": 137853602.43227252,
+        "fromId": "SYSTEM",
+        "id": "66b2fce6-86f0-43bb-8333-da26ff0d8e3c",
+        "timestamp": 1774386465,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    },
+    {
+        "amount": 159910178.82143614,
+        "fromId": "SYSTEM",
+        "id": "60876b84-818c-4c37-b7a4-0585eb97fe67",
+        "timestamp": 1774386765,
+        "toId": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "type": "DEPOSIT_ACCUMULATION"
+    }
+]

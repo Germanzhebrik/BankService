@@ -30,6 +30,7 @@ namespace SalaryRequestStatusUtils {
 		if (str == "PENDING") return SalaryRequestStatus::PENDING;
 		if (str == "APPROVED") return SalaryRequestStatus::APPROVED;
 		if (str == "REJECTED") return SalaryRequestStatus::REJECTED;
+		if (str == "PAID") return SalaryRequestStatus::PAID;
 		throw std::runtime_error("Error in stringToSalaryRequestStatus");
 	}
 
@@ -39,6 +40,7 @@ namespace SalaryRequestStatusUtils {
 		case PENDING: return "PENDING";
 		case APPROVED: return "APPROVED";
 		case REJECTED: return "REJECTED";
+		case PAID: return "PAID";
 		}
 		return "UNKNOWN";
 	}
@@ -65,3 +67,4 @@ namespace TransactionTypeUtils {
 	}
 
 };
+//test

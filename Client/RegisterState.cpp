@@ -50,7 +50,8 @@ void RegisterState::handleInput(UIContext& context) {
             });
 
         if (response["status"] == "ok") {
-            std::cout << "\nSUCCESS: Registration complete! Please wait for manager approval (if required).\n";
+            if (role == "client") std::cout << "\nSUCCESS: Registration complete! Please wait for manager approval (if required).\n";
+            else std::cout << "\nSUCCESS: Registration complete!\n";
             context.setState(std::make_unique<GuestState>());
         }
         else {

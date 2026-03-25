@@ -87,7 +87,7 @@ void ClientState::showAllBanks(UIContext& context) {
 }
 
 void ClientState::manageAccounts(UIContext& context) {
-    std::cout << "\n1. Open Account\n2. Close Account\n3. Transfer\n4. Transaction History\n0. Back\nChoice: ";
+    std::cout << "\n1. Open Account\n2. Close Account\n3. Transfer\n4. Transaction History\n5. View accounts\n0. Back\nChoice: ";
     int act;
     if (!(std::cin >> act) || act == 0) { clearInput(); return; }
 
@@ -114,11 +114,15 @@ void ClientState::manageAccounts(UIContext& context) {
         showHistory(context);
         return;
     }
+    else if (act == 5) {
+        printMyAccounts(context);
+        return;
+    }
     handleResponse(res);
 }
 
 void ClientState::manageDeposits(UIContext& context) {
-    std::cout << "\n1. Create Deposit\n2. Close Deposit\n3. Transfer\n0. Back\nChoice: ";
+    std::cout << "\n1. Create Deposit\n2. Close Deposit\n3. Transfer\n4. View all deposits\n0. Back\nChoice: ";
     int act;
     if (!(std::cin >> act) || act == 0) { clearInput(); return; }
 
@@ -141,7 +145,10 @@ void ClientState::manageDeposits(UIContext& context) {
         executeTransfer(context);
         return;
     }
-
+    else if (act == 4) {
+        printMyDeposits(context);
+        return;
+    }
     handleResponse(res);
 }
 

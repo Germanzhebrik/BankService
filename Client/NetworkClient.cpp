@@ -64,7 +64,7 @@ std::string NetworkClient::sendRequest(const std::string& requestJson) {
     if (bytesSend == SOCKET_ERROR)
         throw std::runtime_error("Failed to send data: " + std::to_string(WSAGetLastError()));
 
-    char buffer[4096];
+    char buffer[65536];
     int bytesReceived = recv(clientSocket_, buffer, sizeof(buffer) - 1, 0);
     if (bytesReceived > 0) {
         buffer[bytesReceived] = '\0';

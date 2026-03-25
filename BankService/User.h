@@ -21,16 +21,6 @@ public:
 		salt_(std::move(salt)),
 		role_(role)
 	{}
-	User(std::string login,
-		std::string passwordHash,
-		std::string salt,
-		Role role)
-		: id_(MYUUID::generate()),
-		login_(std::move(login)),
-		passwordHash_(std::move(passwordHash)),
-		salt_(std::move(salt)),
-		role_(role)
-	{}
 
 	virtual ~User() = default;
 

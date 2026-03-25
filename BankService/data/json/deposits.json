@@ -1,0 +1,20 @@
+[
+    {
+        "balance": 63.283,
+        "bankId": "970dc654-993e-44e8-b0b2-229241b396c0",
+        "blocked": true,
+        "clientId": "3de67a3c-23ee-4a08-b2ea-e88f1bfd4aee",
+        "closed": true,
+        "id": "19356dae-d470-45fd-8b0b-5023a2be9a16",
+        "interestRate": 0.1
+    },
+    {
+        "balance": 1159348796.455412,
+        "bankId": "3715f54e-ff35-444a-9425-12fa0cd75837",
+        "blocked": false,
+        "clientId": "3de67a3c-23ee-4a08-b2ea-e88f1bfd4aee",
+        "closed": false,
+        "id": "e30e8bab-1146-4dc4-85c5-74c5a983f65d",
+        "interestRate": 0.16
+    }
+]

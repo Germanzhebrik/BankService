@@ -1,17 +1,32 @@
 [
     {
-        "approved": false,
-        "id": "5565434b-92b9-4349-bfa7-be8e6a011b76",
-        "login": "german",
-        "passwordHash": "2fca9b426ab730dcda26b4ad9142515eec1f6d928af15104fb0682efd01ecdeb",
-        "role": "CLIENT",
-        "salt": "sTY36SZiUwBiPuia"
+        "id": "62ed71f4-8418-44be-acf4-2c6e8cae7e4e",
+        "login": "manager",
+        "passwordHash": "335afc2011b636e84d751900f1728d87e00e1f4da0ef995a0a25244212d4d972",
+        "role": "MANAGER",
+        "salt": "KyTCUCNgg7IRhluz"
     },
     {
-        "id": "12bb5ba0-3af2-42bb-ad92-a564b27eb8dc",
-        "login": "714f2d6d-63ae-40f7-9c67-bc5308762556",
-        "passwordHash": "manager",
-        "role": "MANAGER",
-        "salt": "c32fae3b8f46398b3a5e9b4363a13bdc468f47c4deb5d6030f7f51ca79083059"
+        "approved": true,
+        "id": "3de67a3c-23ee-4a08-b2ea-e88f1bfd4aee",
+        "login": "german",
+        "passwordHash": "4bd874052213796033446e2382bc5ebd79a2b1410f6e60a8a24ce7bdf887df21",
+        "role": "CLIENT",
+        "salt": "W1fTp5psQv4xegwr"
+    },
+    {
+        "approved": true,
+        "id": "ddb29882-bf11-44c9-a8eb-9d73209c272b",
+        "login": "dima",
+        "passwordHash": "d2634311fa79a192c186bcac56dbddd482928ea2018ad51011319e0d0a2e46df",
+        "role": "CLIENT",
+        "salt": "e7D7jxCbovmPN1RU"
+    },
+    {
+        "id": "e8b5071a-f208-468a-aafe-6d163207a920",
+        "login": "admin",
+        "passwordHash": "671fff04b9cd4542e7be51c82e98e96e5363134f6c97a7ebfc79323d3ef665f2",
+        "role": "ADMIN",
+        "salt": "bfUDBhs81XQj60VL"
     }
 ]

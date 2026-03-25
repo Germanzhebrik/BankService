@@ -1,0 +1,34 @@
+[
+    {
+        "balance": 0.0,
+        "bankId": "3715f54e-ff35-444a-9425-12fa0cd75837",
+        "blocked": false,
+        "clientId": "3de67a3c-23ee-4a08-b2ea-e88f1bfd4aee",
+        "closed": true,
+        "id": "896444f6-59a9-4644-a4f8-ed1a82160027"
+    },
+    {
+        "balance": 0.0,
+        "bankId": "970dc654-993e-44e8-b0b2-229241b396c0",
+        "blocked": false,
+        "clientId": "3de67a3c-23ee-4a08-b2ea-e88f1bfd4aee",
+        "closed": false,
+        "id": "cbca6e6e-290e-4093-a15f-48e89aa69e57"
+    },
+    {
+        "balance": 3480.0,
+        "bankId": "c19600d2-ef89-454d-be11-b15b8cb41243",
+        "blocked": false,
+        "clientId": "ddb29882-bf11-44c9-a8eb-9d73209c272b",
+        "closed": false,
+        "id": "ff785a1b-3efd-4a92-8e8f-9fcbfb6466bd"
+    },
+    {
+        "balance": 0.0,
+        "bankId": "970dc654-993e-44e8-b0b2-229241b396c0",
+        "blocked": false,
+        "clientId": "bc38d2fa-e529-408d-aaab-70cccfc10b32",
+        "closed": true,
+        "id": "ba861d31-b6f6-42c6-ba9f-1c63e0f8f677"
+    }
+]
